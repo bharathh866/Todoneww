@@ -1,0 +1,6 @@
+{
+  "name": "Folio Tasks",
+  "description": "A fast, focused personal task list with instant filtering and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
